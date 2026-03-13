@@ -1,0 +1,9 @@
+
+Sales Data Analysis Summary
+---------------------------
+
+Total Sales: 18000
+
+Top Category: Electronics
+
+Best Performing Month: 2023-04
